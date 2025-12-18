@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="/assets/images/favicon.ico" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>اپلیکیشن درخواست خودرو تپسی</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./css/fonts.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"
+      integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/solid.min.css"
+      integrity="sha512-6mc0R607di/biCutMUtU9K7NtNewiGQzrvWX4bWTeqmljZdJrwYvKJtnhgR+Ryvj+NRJ8+NnnCM/biGqMe/iRA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="main-header">
+      <nav class="nav container">
+        <a class="nav__logo" href="">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="102"
+            height="22"
+            viewBox="0 0 102 22"
+          >
+            <g fill-rule="evenodd">
+              <path
+                fill="#000"
+                d="M102 5.946h-3.222v4.28H91.8v-4.28h-3.221v4.28h-5.637a1.878 1.878 0 0 1-1.879-1.872V5.946h-3.221v2.408a1.878 1.878 0 0 1-1.879 1.873 1.878 1.878 0 0 1-1.879-1.873V5.946h-3.221v2.408a1.878 1.878 0 0 1-1.879 1.873h-1.879V5.946h-3.22v4.28h-17.18v3.212h3.758v.535c0 2.656-2.167 4.816-4.831 4.816-2.664 0-4.832-2.16-4.832-4.816v-3.746H37.58v3.746c0 4.426 3.613 8.027 8.053 8.027 4.44 0 8.052-3.6 8.052-8.027v-.535H68.985a5.09 5.09 0 0 0 3.489-1.381 5.09 5.09 0 0 0 3.49 1.38 5.09 5.09 0 0 0 3.489-1.38 5.089 5.089 0 0 0 3.489 1.38H102V5.947z"
+              ></path>
+              <path
+                fill="#000"
+                d="M84.702 19.297h3.854V22h3.304v-5.946h-7.158zM102 0h-6.561v2.973H102z"
+              ></path>
+              <path
+                fill="#FF5B35"
+                d="M26.842 11.297H10.737V5.946h16.105zM26.842 22H0v-5.351h26.842z"
+              ></path>
+            </g></svg
+        ></a>
+        <div class="nav__toggler">
+          <div class="bar bar-one"></div>
+          <div class="bar bar-two"></div>
+          <div class="bar bar-three"></div>
+        </div>
+        <ul class="nav__list list">
+          <li class="nav__item">
+            <a href="">پشتیبانی</a>
+          </li>
+          <li class="nav__item">
+            <a href="">امور سهام</a>
+          </li>
+          <li class="nav__item">
+            <a href="">تپسی پک</a>
+          </li>
+          <li class="nav__item">
+            <a href="">فرصت های شغلی</a>
+          </li>
+          <li class="nav__item">
+            <a href="">وبلاگ</a>
+          </li>
+          <li class="nav__item cta">
+            <a class="btn btn--primary" href="">دانلود تپسی</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero__section">
+      <picture>
+        <source
+          srcset="/assets/images/banner.webp"
+          type="image/webp"
+          media="(min-width: 768px)"
+        />
+        <source
+          srcset="/assets/images/banner.jpg"
+          type="image/jpg"
+          media="(min-width: 768px)"
+        />
+        <source
+          srcset="/assets/images/banner-mobile.webp"
+          type="image/webp"
+          media="(max-width: 768px)"
+        />
+        <source
+          srcset="/assets/images/banner-mobile.jpg"
+          type="image/jpg"
+          media="(max-width: 768px)"
+        />
+        <img alt="banner" src="/assets/images/banner.jpg" class="banner-img" />
+      </picture>
+
+      <picture>
+        <source
+          srcset="/assets/images/mockup-phone.webp"
+          type="image/webp"
+          media="(min-width: 1024px)"
+        />
+        <source
+          srcset="/assets/images/mockup-phone.png"
+          type="image/png"
+          media="(min-width: 1024px)"
+        />
+        <img alt="phone" class="banner-phone" aria-label="banner phone" />
+      </picture>
+
+      <div class="hero-wrapper container">
+        <div class="intro-btn">
+          <h1>تپسی</h1>
+          <h2>اپلیکیشن درخواست خودرو و پیک</h2>
+          <div class="intro-wrapper">
+            <div class="intro-btn__passenger">
+              <a href="" class="passenger__btn">
+                <i class="fa fa-arrow-down"></i>
+                <p>دانلود اپلیکیشن مسافران</p>
+              </a>
+            </div>
+            <div class="intro-btn__passenger">
+              <a href="" class="passenger__btn">
+                <i class="fa fa-ambulance"></i>
+                <p>وب اپلیکیشن مسافران</p>
+              </a>
+            </div>
+            <div class="intro-btn__driver">
+              <a href="" class="driver__btn">
+                <i class="fa fa-arrow-down"></i>
+                <p>دانلود اپلیکیشن رانندگان</p>
+              </a>
+            </div>
+            <div class="intro-btn__driver">
+              <a href="" class="driver__btn">
+                <i class="fa fa-car"></i>
+                <p>ثبت نام راننده</p>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services container block">
+      <h2 class="services__title">سرویس های تپسی</h2>
+      <div class="services__tabs" id="nav-tab" role="tablist">
+        <div class="fade-edge-left"></div>
+        <div class="fade-edge-right"></div>
+        <a class="tab active" data-tab-target="nav-classic-tab">
+          <img src="/assets/images/cc-classic.png" alt="tapsi-classic-icon" />
+          <p>تپسی کلاسیک</p>
+        </a>
+        <a class="tab" data-tab-target="nav-tel-tab">
+          <img src="/assets/images/cc-tel.png" alt="tapsi-tel-icon" />
+          <p>تپسی تلفنی</p>
+        </a>
+        <a class="tab" data-tab-target="nav-line-tab">
+          <img src="/assets/images/cc-line.png" alt="tapsi-line-icon" />
+          <p>تپسی لاین</p>
+        </a>
+        <a class="tab" data-tab-target="nav-motopeyk-tab">
+          <img src="/assets/images/cc-motopeyk.png" alt="motopeyk-icon" />
+          <p>موتوپیک</p>
+        </a>
+        <a class="tab" data-tab-target="nav-autopeyk-tab">
+          <img src="/assets/images/cc-autopeyk.png" alt="autopeyk-icon" />
+          <p>اتوپیک</p>
+        </a>
+        <a class="tab" data-tab-target="nav-plus-tab">
+          <img src="/assets/images/cc-plus.png" alt="tapsi-plus-icon" />
+          <p>تپسی پلاس</p>
+        </a>
+        <a class="tab" data-tab-target="nav-taxi-tab">
+          <img src="/assets/images/cc-taxi.png" alt="tapsi-taxi-icon" />
+          <p>تاکسی</p>
+        </a>
+        <a class="tab" data-tab-target="nav-hamyar-tab">
+          <img src="/assets/images/cc-hamyar.png" alt="hamyar-icon" />
+          <p>همیار</p>
+        </a>
+      </div>
+      <div class="services__tab-content container">
+        <div class="tab-content active" id="nav-classic-tab">
+          <div class="tab-content__image">
+            <img src="../assets/images/services-classic.webp" alt="" />
+          </div>
+          <div class="tab-content__body">
+            <h3 class="tab-content__title">تپسی کلاسیک</h3>
+            <p class="tab-content__text">
+              با سرویس کلاسیک تپسی، یک خودروی اختصاصی برای رسیدن به مقصدتان
+              دارید. تپسی کلاسیک، راهی سریع و آسان برای سفرهای درون‌شهری در هر
+              ساعتی از روز است. در این سرویس، شما امکان تعیین دو یا چند مقصد و
+              همچنین توقف در مسیر را دارید.
+            </p>
+          </div>
+        </div>
+        <div class="tab-content" id="nav-tel-tab">
+          <div class="tab-content__image">
+            <img src="../assets/images/services-tel.webp" alt="" />
+          </div>
+          <div class="tab-content__body">
+            <h3 class="tab-content__title">تپسی تلفنی</h3>
+            <p class="tab-content__text">
+              سرویس تپسی تلفنی یا ۱۶۳۰، این امکان را به شما می‌دهد که بدون نیاز
+              به اینترنت و اپلیکیشن، درخواست خودرو بدهید. این سرویس تاکسی تلفنی
+              مناسب زمانی است که به هر دلیلی دسترسی به اینترنت یا اپلیکیشن
+              ندارید. همچنین سرویس تلفنی تپسی، راه حلی مناسب برای افرادی است که
+              کار کردن با اپلیکیشن‌های موبایلی برایشان راحت نیست.
+            </p>
+          </div>
+        </div>
+        <div class="tab-content" id="nav-line-tab">
+          <div class="tab-content__image">
+            <img src="../assets/images/services-line.webp" alt="" />
+          </div>
+          <div class="tab-content__body">
+            <h3 class="tab-content__title">تپسی لاین</h3>
+            <p class="tab-content__text">
+              تپسی لاین سرویسی است که امکان سفر اشتراکی را برایتان فراهم می‌کند.
+              در این سرویس شما با مسافر دیگری که هم‌مسیرتان است، هم‌سفر خواهید
+              بود و هزینه سفرتان تقسیم می‌شود. این سرویس در حال حاضر به دلیل
+              شرایط همه‌گیری بیماری کرونا از دسترس خارج شده اما با بهبود شرایط
+              می‌توانید از سرویس لاین استفاده کنید.
+            </p>
+          </div>
+        </div>
+        <div class="tab-content" id="nav-motopeyk-tab">
+          <div class="tab-content__image">
+            <img src="../assets/images/services-motopeyk.webp" alt="" />
+          </div>
+          <div class="tab-content__body">
+            <h3 class="tab-content__title">موتوپیک</h3>
+            <p class="tab-content__text">
+              با استفاده از سرویس موتوپیک، بسته‌ها و مرسولاتتان با پیک موتور به
+              مقصد ارسال می‌شوند. این سرویس مناسب زمانی است که می‌خواهید مرسوله
+              سریع‌تر به مقصد برسد. در این سرویس، شما می‌توانید مسیر رسیدن
+              مرسوله‌تان به مقصد را به صورت لحظه‌ای روی نقشه دنبال کنید.
+            </p>
+          </div>
+        </div>
+        <div class="tab-content" id="nav-autopeyk-tab">
+          <div class="tab-content__image">
+            <img src="../assets/images/services-autopeyk.webp" alt="" />
+          </div>
+          <div class="tab-content__body">
+            <h3 class="tab-content__title">اتوپیک</h3>
+            <p class="tab-content__text">
+              اتوپیک سرویسی برای ارسال بسته‌های شما با خودرو است. این سرویس،
+              برای زمانی مناسب است که بسته‌های شما، با موتور قابل ارسال نیستند و
+              یا در حین جابجایی، نیاز به مراقبت بیشتری دارند. در این سرویس نیز
+              امکان رصد لحظه ‌به لحظه موقعیت مکانی مرسوله تا زمان رسیدن به مقصد
+              فراهم است.
+            </p>
+          </div>
+        </div>
+        <div class="tab-content" id="nav-plus-tab">
+          <div class="tab-content__image">
+            <img src="../assets/images/services-plus.webp" alt="" />
+          </div>
+          <div class="tab-content__body">
+            <h3 class="tab-content__title">تپسی پلاس</h3>
+            <p class="tab-content__text">
+              در سرویس پلاس تاکسی اینترنتی تپسی، خودرویی با مدل بالاتر و عمر
+              کمتر، به دنبال شما خواهد آمد. همچنین، رانندگان این سرویس بالاترین
+              امتیاز را از مسافران دریافت کرده‌اند. در این سرویس که در حال حاضر
+              در تهران فعال است، امکان تعیین چند مقصد یا توقف در حین سفر، وجود
+              دارد.
+            </p>
+          </div>
+        </div>
+        <div class="tab-content" id="nav-taxi-tab">
+          <div class="tab-content__image">
+            <img src="../assets/images/services-taxi.webp" alt="" />
+          </div>
+          <div class="tab-content__body">
+            <h3 class="tab-content__title">تپسی تاکسی</h3>
+            <p class="tab-content__text">
+              در سرویس تاکسی تپسی، تاکسی‌های زرد یا سبز شما را به مقصدتان
+              می‌رسانند. این سرویس در حال حاضر در تهران فعال است و چنانچه به
+              دلایلی مانند ورود به محدوده طرح ترافیک یا طرح آلودگی هوا، ترجیح
+              بدهید از تاکسی برای رفت‌وآمدتان استفاده کنید، گزینه مناسبی خواهد
+              بود.
+            </p>
+          </div>
+        </div>
+        <div class="tab-content" id="nav-hamyar-tab">
+          <div class="tab-content__image">
+            <img src="../assets/images/services-hamyar.webp" alt="" />
+          </div>
+          <div class="tab-content__body">
+            <h3 class="tab-content__title">همیار</h3>
+            <p class="tab-content__text">
+              سرویس همیار تپسی، به جای شما خرید می‌کند. کافیست فروشگاه مورد نظر
+              خود را به عنوان مبدا مشخص کرده و لیست خریدتان را داخل اپ وارد
+              کنید. این خرید‌ها می‌تواند از سوپرمارکت یا داروخانه مورد نظر شما
+              باشند.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seprator container"></section>
+
+    <section class="block-plan container block">
+      <div class="plan">
+        <div class="card card--secondary">
+          <header class="card__header">
+            <span class="plan__intro">
+              <span class="plan__name">عادی</span>
+              <span class="badge badge--secondary">10% off</span>
+            </span>
+            <span class="plan__price">290,000</span>
+            <span class="plan__billing-cycle">ماهانه / تومان</span>
+            <span class="plan__description">سرویس ماشین های معمولی</span>
+          </header>
+          <div class="card__body">
+            <ul class="list list--tick">
+              <li class="list__item">کیفیت معمولی</li>
+              <li class="list__item">کیفیت معمولی</li>
+              <li class="list__item">کیفیت معمولی</li>
+              <li class="list__item">کیفیت معمولی</li>
+            </ul>
+            <button class="btn btn--secondary btn--block">ثبت سفارش</button>
+          </div>
+        </div>
+      </div>
+      <div class="plan plan--popular">
+        <div class="card card--primary">
+          <header class="card__header">
+            <span class="plan__intro">
+              <span class="plan__name">اقتصادی</span>
+              <span class="badge badge--primary">15% off</span>
+            </span>
+            <span class="plan__price">390,000</span>
+            <span class="plan__billing-cycle">ماهانه / تومان</span>
+            <span class="plan__description">سرویس ماشین های کلاسیک</span>
+          </header>
+          <div class="card__body">
+            <ul class="list list--tick">
+              <li class="list__item">کیفیت عالی</li>
+              <li class="list__item">کم سر و صدا</li>
+              <li class="list__item">زمان محدود</li>
+              <li class="list__item">سرویس روزانه</li>
+            </ul>
+            <button class="btn btn--primary btn--block">ثبت سفارش</button>
+          </div>
+        </div>
+      </div>
+      <div class="plan">
+        <div class="card card--secondary">
+          <header class="card__header">
+            <span class="plan__intro">
+              <span class="plan__name">ویژه</span>
+              <span class="badge badge--secondary">20% off</span>
+            </span>
+            <span class="plan__price">490,000</span>
+            <span class="plan__billing-cycle">ماهانه / تومان</span>
+            <span class="plan__description">سرویس ماشین های مدل بالا</span>
+          </header>
+          <div class="card__body">
+            <ul class="list list--tick">
+              <li class="list__item">کیفیت خیلی فن</li>
+              <li class="list__item">بی سر و صدا</li>
+              <li class="list__item">زمان نامحدود</li>
+              <li class="list__item">سرویس نامحدود</li>
+            </ul>
+            <button class="btn btn--secondary btn--block">ثبت سفارش</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature container block">
+      <div class="feature__image">
+        <img src="../assets/images/i-mac.jpg" alt="" />
+      </div>
+      <div class="feature__body">
+        <h2 class="feature__title">خدمات تپسی برای کسب و کارها</h2>
+        <p class="feature__text">
+          پنل سازمانی تپسی، یک سامانه تحت وب است که بادگی امکان درخواست هم زمان
+          تعداد نامحدودی خودرو و پیک را برای کسب و کارها و سازمان ها فراهم می
+          کند. و با استفاده از آن می توانید ماموریت های درون شهری و ارسال
+          کالاهای خود را به سادگی مدیریت کنید.
+        </p>
+        <a href="_blank" class="feature__readmore"
+          >اطلاعات بیشتر سرویس سازمانی</a
+        >
+        <button class="btn btn--primary">ورود و ثبت نام پنل سازمانی</button>
+      </div>
+    </section>
+
+    <section class="feature container block reverse">
+      <div class="feature__image">
+        <img src="../assets/images/macbook.webp" alt="" />
+      </div>
+      <div class="feature__body">
+        <h2 class="feature__title">خرید کد اعتبار تپسی</h2>
+        <p class="feature__text">
+          کاربران، کسب‌وکارها و سازمان‌ها می‌توانند به تعداد و مبلغ مورد نظرشان،
+          کد اعتبار یا کد تخفیف تپسی تهیه کرده، برای خود، پرسنل و یا مشتریانشان
+          استفاده کنند و از تخفیف‌های ویژه تپسی نیز بهره‌مند شوند. این کدها
+          امکان سفارشی‌سازی بر اساس مبدا، مقصد، زمان، درصد و مبلغ را دارند.
+        </p>
+        <button class="btn btn--primary">خرید کد اعتبار و تخفیف</button>
+      </div>
+    </section>
+
+    <section class="seprator container"></section>
+
+    <section class="blog container">
+      <h2 class="blog__title">تازه ترین های وبلاگ تپسی</h2>
+      <div class="blog__posts">
+        <a href="" class="post">
+          <img src="../assets/images/blog-1.jpg" alt="" class="post__image" />
+          <h3 class="post__title">سرویس پرداخت اعتباری تپسی فعال شد</h3>
+          <p class="post__text">
+            سرویس پرداخت اعتباری تپسی (تپسی‌پی) سرویسی است که به شما امکان
+            می‌دهد هزینه سفرهایتان با تپسی را در پایان هر ماه پرداخت کنید.
+          </p>
+        </a>
+        <a href="" class="post">
+          <img src="../assets/images/blog-2.jpg" alt="" class="post__image" />
+          <h3 class="post__title">
+            تپسی‌پک ، سرویس جدید تپسی برای ارسال به‌صرفه
+          </h3>
+          <p class="post__text">
+            تمایل مردم به خرید آنلاین و غیرحضوری روز به روز در حال افزایش است و
+            روزانه افراد زیادی بدون مراجعه به فروشگاه‌ها، کالاهای مورد نیاز خود
+            را تهیه و در محل کار یا خانه دریافت می‌کنند.
+          </p>
+        </a>
+        <a href="" class="post">
+          <img src="../assets/images/blog-3.jpg" alt="" class="post__image" />
+          <h3 class="post__title">
+            دومین دوره انتخابات اتحادیه کسب و کارهای مجازی
+          </h3>
+          <p class="post__text">
+            دیدگاه و اهداف میلاد منشی‌پور، کاندیدای دومین دوره انتخابات اتحادیه
+            کسب و کارهای مجازی درباره‌ من من میلاد منشی پور، مدیرعامل و هم
+            بنیان‌گذار تپسی هستم؛
+          </p>
+        </a>
+      </div>
+    </section>
+
+    <section class="travell container">
+      <h2 class="travell__title">جوایز ویژه</h2>
+      <div class="travell__slides">
+        <div class="travell__slide">
+          <div class="slide__image">
+            <img src="../assets/images/travell-1.jpg" alt="" />
+          </div>
+          <div class="slide__detail">
+            <div class="slide__header">
+              <span class="slide__badge badge badge--primary">ویژه</span>
+              <span>اقامت رایگان &bull; سفر 3 روزه</span>
+            </div>
+            <h3 class="slide__title">سفر به قلب کویر لوت</h3>
+            <div class="slide__icon">
+              <div>
+                <span class="fa fa-heart"></span>
+                <span>12</span>
+                <span class="fa fa-eye"></span>
+                <span>24</span>
+              </div>
+              <div>
+                <span class="fa fa-edit"></span>
+                <span class="fa fa-trash"></span>
+              </div>
+            </div>
+            <div class="avatar__groups">
+              <div class="avatar">
+                <img src="../assets/images/avatar-1.png" alt="" />
+              </div>
+              <div class="avatar">
+                <img src="../assets/images/avatar-2.png" alt="" />
+              </div>
+              <div class="avatar">
+                <img src="../assets/images/avatar-3.png" alt="" />
+              </div>
+              <div class="hidden__avatar"><span> 10 +</span></div>
+              <span class="avatar__suggest">پیشنهاد</span>
+            </div>
+          </div>
+        </div>
+        <div class="travell__slide">
+          <div class="slide__image">
+            <img src="../assets/images/travell-2.jpg" alt="" />
+          </div>
+          <div class="slide__detail">
+            <div class="slide__header">
+              <span class="slide__badge badge badge--primary">ویژه</span>
+              <span>اقامت رایگان &bull; سفر 5 روزه</span>
+            </div>
+            <h3 class="slide__title">سفر به قلب شمال ایران</h3>
+            <div class="slide__icon">
+              <div>
+                <span class="fa fa-heart"></span>
+                <span>12</span>
+                <span class="fa fa-eye"></span>
+                <span>24</span>
+              </div>
+              <div>
+                <span class="fa fa-edit"></span>
+                <span class="fa fa-trash"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="travell__slide">
+          <div class="slide__image">
+            <img src="../assets/images/travell-3.jpg" alt="" />
+          </div>
+          <div class="slide__detail">
+            <div class="slide__header">
+              <span class="slide__badge badge badge--primary">ویژه</span>
+              <span>اقامت رایگان &bull; سفر 6 روزه</span>
+            </div>
+            <h3 class="slide__title">سفر به قلب جزایر جنوب</h3>
+            <div class="slide__icon">
+              <div>
+                <span class="fa fa-heart"></span>
+                <span>12</span>
+                <span class="fa fa-eye"></span>
+                <span>24</span>
+              </div>
+              <div>
+                <span class="fa fa-edit"></span>
+                <span class="fa fa-trash"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="travell__slide">
+          <div class="slide__image">
+            <img src="../assets/images/travell-4.jpg" alt="" />
+          </div>
+          <div class="slide__detail">
+            <div class="slide__header">
+              <span class="slide__badge badge badge--primary">ویژه</span>
+              <span>اقامت رایگان &bull; سفر 4 روزه</span>
+            </div>
+            <h3 class="slide__title">سفر به نصف جهان</h3>
+            <div class="slide__icon">
+              <div>
+                <span class="fa fa-heart"></span>
+                <span>12</span>
+                <span class="fa fa-eye"></span>
+                <span>24</span>
+              </div>
+              <div>
+                <span class="fa fa-edit"></span>
+                <span class="fa fa-trash"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="resume-section container">
+      <div class="resume">
+        <header class="resume__header">
+          <h2 class="resume__heading">رزومه و سوابق</h2>
+          <div class="resume__icon">
+            <span class="icon__text">ویرایش</span>
+            <span class="icon__img">
+              <i class="fa-regular fa-pen-to-square"></i>
+            </span>
+          </div>
+        </header>
+        <div class="resume__content">
+          <div class="resume__description">
+            <h3 class="resume__title">درباره سیبیلوف :</h3>
+            <p class="resume__text">
+              صابر نوری هستم طراح گرافیک با 10 سال سابقه فعالیت در حوزه طراحی در
+              شاخه های مختلف دارای 5 سال تجربه حرفه ای در زمینه طراحی Ui/Ux و
+              طراحی لوگو
+            </p>
+          </div>
+          <span class="resume__icon">
+            <i class="fa-regular fa-pen-to-square"></i>
+          </span>
+        </div>
+      </div>
+      <div class="accordion">
+        <header class="accordion__header">
+          <h2 class="accordion__heading">سوابق کاری</h2>
+          <div class="accordion__icon">
+            <span>
+              <i class="fa-solid fa-circle-plus"></i>
+            </span>
+            <span class="icon__chevron">
+              <i class="fa-solid fa-circle-chevron-left"></i>
+            </span>
+          </div>
+        </header>
+        <div class="accordion__content">
+          <div class="accordion__records">
+            <div class="accordion__flex">
+              <div class="records__image">
+                <img src="../assets/images/record.svg" alt="" />
+              </div>
+              <div class="records__content">
+                <div class="record__header">
+                  <h3 class="record__title">
+                    مرکز رشد دانشگاه سیستان و بلوچستان
+                  </h3>
+                  <p class="record__date">مهر 1395 - بهمن 1398 ( 3 سال )</p>
+                </div>
+                <p class="record__post">طراح گرافیک</p>
+                <p class="record__place">
+                  مدیر واحد گرافیک مرکز رشد دانشکاه سیستان و بلوچستان. +600
+                  پروژه طراحی شده تبلیغاتی در این سمت
+                </p>
+              </div>
+            </div>
+            <span class="record__icon">
+              <i class="fa-regular fa-pen-to-square"></i>
+            </span>
+          </div>
+          <div class="accordion__records">
+            <div class="accordion__flex">
+              <div class="records__image">
+                <img src="../assets/images/record.svg" alt="" />
+              </div>
+              <div class="records__content">
+                <div class="record__header">
+                  <h3 class="record__title">استارآپ آنیف</h3>
+                  <p class="record__date">آبان 1396 - فروردین 1399 ( 2 سال )</p>
+                </div>
+                <p class="record__post">طراح تبلیغات</p>
+                <p class="record__place">
+                  طراحی کمپین های تبلیغاتی استارتاپ آنیف در حوزه صنایع غذایی
+                </p>
+              </div>
+            </div>
+            <span class="record__icon">
+              <i class="fa-regular fa-pen-to-square"></i>
+            </span>
+          </div>
+        </div>
+      </div>
+      <div class="accordion">
+        <header class="accordion__header">
+          <h2 class="accordion__heading">سوابق تحصیلی</h2>
+          <div class="accordion__icon">
+            <span>
+              <i class="fa-solid fa-circle-plus"></i>
+            </span>
+            <span class="icon__chevron">
+              <i class="fa-solid fa-circle-chevron-left"></i>
+            </span>
+          </div>
+        </header>
+        <div class="accordion__content">
+          <div class="accordion__records">
+            <div class="accordion__flex">
+              <div class="records__image">
+                <img src="../assets/images/education.svg" alt="" />
+              </div>
+              <div class="records__content">
+                <div class="record__header">
+                  <h3 class="record__title">لیسانس مهندسی شیمی</h3>
+                </div>
+                <p class="record__post">دانشگاه سیستان و بلوچستان</p>
+                <p class="record__place">مهر 1394 - بهمن 1398 ( 4 سال )</p>
+              </div>
+            </div>
+            <span class="record__icon">
+              <i class="fa-regular fa-pen-to-square"></i>
+            </span>
+          </div>
+        </div>
+      </div>
+      <div class="accordion">
+        <header class="accordion__header">
+          <h2 class="accordion__heading">زبان های مسلط</h2>
+          <div class="accordion__icon">
+            <span>
+              <i class="fa-solid fa-circle-plus"></i>
+            </span>
+            <span class="icon__chevron">
+              <i class="fa-solid fa-circle-chevron-left"></i>
+            </span>
+          </div>
+        </header>
+        <div class="accordion__content">
+          <div class="accordion__lang">
+            <div class="accordion__flex">
+              <div class="lang__image">
+                <img src="../assets/images/lang.svg" alt="" />
+              </div>
+              <div class="lang__content">
+                <h3 class="lang__title">فارسی</h3>
+                <h3 class="lang__title">انگلیسی</h3>
+                <h3 class="lang__title">ترکی</h3>
+              </div>
+            </div>
+            <span class="record__icon">
+              <i class="fa-regular fa-pen-to-square"></i>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-us container block">
+      <h2 class="contact-us__title">ارتباط با</h2>
+      <h3 class="contact-us__description">
+        شما می توانید، نظرات و انتقادات خود را برای ما بفرستید
+      </h3>
+      <div class="contact-us__address__info">
+        <span class="address__email">
+          <i class="fa fa-envelope"></i>
+          info@hamed.ir</span
+        >
+        <span class="address__mobile">
+          <i class="fa-solid fa-mobile-screen-button"></i>
+          +989332766470</span
+        >
+        <span class="address__address">
+          <i class="fa-sharp fa-solid fa-location-dot"></i>
+          ایران، مشهد ، هفت تیر</span
+        >
+      </div>
+      <img src="assets/images/map.jpg" alt="map" class="contact-us__map" />
+      <div class="contact-us__social">
+        <a href="" class="fa-brands fa-twitter"></a>
+        <a href="" class="fa-brands fa-facebook-f"></a>
+        <a href="" class="fa-brands fa-linkedin-in"></a>
+      </div>
+      <form action="_blank" class="contact-us__commentform">
+        <h3 class="comments__title">نظرات شما</h3>
+        <input
+          type="text"
+          name="comment_name"
+          id="comment_name"
+          value="Your Name"
+        />
+        <input
+          type="email"
+          name="comment_Email"
+          id="comment_Email"
+          value="Your Email"
+        />
+        <textarea
+          name="comment_Message"
+          id="comment_Message"
+          cols="30"
+          rows="10"
+        >
+        Your Message</textarea
+        >
+        <button class="btn btn--primary btn--block">Send</button>
+      </form>
+    </section>
+
+    <section class="container block">
+      <h2 class="contact-us__title">رادیو</h2>
+      <div class="select-type">
+        <div class="select-control">
+          <input type="radio" name="webinar" id="typa-a" />
+          <label for="typa-a">رویداد عمومی</label>
+        </div>
+        <div class="select-control">
+          <input type="radio" name="webinar" id="typa-b" />
+          <label for="typa-b">رویداد اختصاصی</label>
+        </div>
+      </div>
+    </section>
+
+    <section class="city-section">
+      <div class="container">
+        <h2 class="city__title">تپسی در ایران</h2>
+        <div class="city__wrapper">
+          <div class="city">
+            <h3 class="city__fa">تهران</h3>
+            <h3 class="city__en">Tehran</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">کرج</h3>
+            <h3 class="city__en">Karaj</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">مشهد</h3>
+            <h3 class="city__en">Mashhad</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">اصفهان</h3>
+            <h3 class="city__en">Isfahan</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">شیراز</h3>
+            <h3 class="city__en">Shiraz</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">ارومیه</h3>
+            <h3 class="city__en">Urmia</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">لاهیجان</h3>
+            <h3 class="city__en">Lahijan</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">رشت</h3>
+            <h3 class="city__en">Rasht</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">انزلی</h3>
+            <h3 class="city__en">Anzali</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">تبریز</h3>
+            <h3 class="city__en">Tabriz</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">ساری</h3>
+            <h3 class="city__en">Sari</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">یزد</h3>
+            <h3 class="city__en">Yazd</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">کرمان</h3>
+            <h3 class="city__en">Kerman</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">قم</h3>
+            <h3 class="city__en">Qom</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">اهواز</h3>
+            <h3 class="city__en">Ahvaz</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">بابل</h3>
+            <h3 class="city__en">Babol</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">قائم شهر</h3>
+            <h3 class="city__en">QaemShahr</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">آمل</h3>
+            <h3 class="city__en">Amol</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">کرمانشاه</h3>
+            <h3 class="city__en">Kermanshah</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">گرگان</h3>
+            <h3 class="city__en">Gorgan</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">قزوین</h3>
+            <h3 class="city__en">Qazvin</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">اراک</h3>
+            <h3 class="city__en">Arak</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">نیشابور</h3>
+            <h3 class="city__en">Neysahbur</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">نور</h3>
+            <h3 class="city__en">Nur</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">محمود آباد</h3>
+            <h3 class="city__en">MahmudAbad</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">بجنورد</h3>
+            <h3 class="city__en">Bojnord</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">اردبیل</h3>
+            <h3 class="city__en">Ardabil</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">همدان</h3>
+            <h3 class="city__en">Hamedan</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">خرم آباد</h3>
+            <h3 class="city__en">KhorramAbad</h3>
+          </div>
+          <div class="city">
+            <h3 class="city__fa">كيش</h3>
+            <h3 class="city__en">Kish</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="main-footer">
+      <div class="container footer">
+        <div class="brand__item">
+          <a href="">
+            <img
+              src="/assets/images/tapsi-logo-white.svg"
+              alt=""
+              class="footer__logo"
+            />
+          </a>
+          <h5>اپلیکیشن درخواست خودرو و پیک</h5>
+          <p>تمام حقوق مادی و معنوی این وبسایت متعلق به تپسی است.</p>
+        </div>
+        <div class="footer__item">
+          <h4 class="footer__item__title">تپسی</h4>
+          <a href="http://" class="footer__item__link">وبلاگ تپسی</a>
+          <a href="http://" class="footer__item__link">فرصت شغلی</a>
+          <a href="http://" class="footer__item__link">تماس با ما</a>
+          <a href="http://" class="footer__item__link">لوگو و هویت سازمانی</a>
+          <a href="http://" class="footer__item__link">معرفی راننده به تپسی</a>
+        </div>
+        <div class="footer__item">
+          <h4 class="footer__item__title">مسافران</h4>
+          <a href="http://" class="footer__item__link">دانلود اپ مسافر</a>
+          <a href="http://" class="footer__item__link">نسخه وب تپسی</a>
+          <a href="http://" class="footer__item__link"
+            >پرسش های متداول مسافران</a
+          >
+          <a href="http://" class="footer__item__link"
+            >شرایط و قوانین مسافران</a
+          >
+          <a href="http://" class="footer__item__link">باشگاه مشتریان</a>
+        </div>
+        <div class="footer__item">
+          <h4 class="footer__item__title">رانندگان</h4>
+          <a href="http://" class="footer__item__link">دانلود اپ سفیر</a>
+          <a href="http://" class="footer__item__link"
+            >ثبت نام راننده تاکسی اینترنتی</a
+          >
+          <a href="http://" class="footer__item__link"
+            >پرسش های متداول سفیران</a
+          >
+          <a href="http://" class="footer__item__link">شرایط و قوانین سفیران</a>
+          <a href="http://" class="footer__item__link">باشگاه سفیران</a>
+        </div>
+        <div class="footer__item">
+          <h4 class="footer__item__title">کسب و کارها</h4>
+          <a href="http://" class="footer__item__link">پنل سازمانی تپسی</a>
+          <a href="http://" class="footer__item__link"
+            >خرید کد اعتبار و تخفیف</a
+          >
+          <a href="http://" class="footer__item__link">دریافت API</a>
+        </div>
+        <div class="trust__item">
+          <div class="trust__logo">
+            <img src="assets/images/trust-etehadiye.png" alt="" />
+          </div>
+          <div class="trust__logo">
+            <img src="assets/images/trust-samandehi.png" alt="" />
+          </div>
+          <div class="trust__logo">
+            <img src="assets/images/trust-enamad.png" alt="" />
+          </div>
+        </div>
+      </div>
+      <div class="social container">
+        <h3 class="social__title">تپسی در شبکه های اجتماعی</h3>
+        <div class="footer__social">
+          <a href="" class="footer__social__iconlink">
+            <svg class="footer__social__icon">
+              <use xlink:href="/assets/images/socialsprite.svg#facebook"></use>
+            </svg>
+          </a>
+          <a href="" class="footer__social__iconlink">
+            <svg class="footer__social__icon">
+              <use xlink:href="/assets/images/socialsprite.svg#instagram"></use>
+            </svg>
+          </a>
+          <a href="" class="footer__social__iconlink">
+            <svg class="footer__social__icon">
+              <use xlink:href="/assets/images/socialsprite.svg#twitter"></use>
+            </svg>
+          </a>
+          <a href="" class="footer__social__iconlink">
+            <svg class="footer__social__icon">
+              <use xlink:href="/assets/images/socialsprite.svg#linkedin"></use>
+            </svg>
+          </a>
+          <a href="" class="footer__social__iconlink">
+            <svg class="footer__social__icon">
+              <use xlink:href="/assets/images/socialsprite.svg#telegram"></use>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/Js/main.js"></script>
+  </body>
+</html>
