@@ -14,13 +14,15 @@
 
 🖼️ پیش‌نمایش پروژه
 
-🖥️ [نمای دسکتاپ](screenshots/desktop-full.jpeg)
+<div align="center">
 
-📱 [نمای موبایل](screenshots/mobile-full.jpeg)
+| 🖥️  [نمای دسکتاپ](screenshots/desktop-full.jpeg) | 📱 [نمای تبلت](screenshots/tablet-full.jpeg) | 📱 [نمای موبایل](screenshots/mobile-full.jpeg) |
+| ---------------- | ---------------- | ---------------- |
 
-🎬 [نمایش زنده (دسکتاپ)](screenshots/desktop-demo.gif)
+  | 🎬  [نمایش زنده (دسکتاپ)](screenshots/desktop-demo.gif) | 🎬 [نمایش زنده (موبایل)](screenshots/mobile-demo.gif) |
+| ---------------- | ---------------- | 
 
-🎬 [نمایش زنده (موبایل)](screenshots/mobile-demo.gif)
+</div>
 
 ## ✨ ویژگی‌های اصلی
 
